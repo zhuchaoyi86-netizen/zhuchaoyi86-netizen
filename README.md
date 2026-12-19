@@ -2,7 +2,7 @@
 
 **[访问我的个人网站 ↗](https://zhuchaoyi86-netizen.github.io/)**　[项目手记](https://zhuchaoyi86-netizen.github.io/#/work) · [行旅摄影](https://zhuchaoyi86-netizen.github.io/#/photos/all) · [诗稿](https://zhuchaoyi86-netizen.github.io/#/poetry) · [个人简历](https://zhuchaoyi86-netizen.github.io/#/resume)
 
-中国地质大学（北京） 信息管理与信息系统
+中国地质大学（北京） 信息管理与信息系统｜
 北京大学 经济学
 
 我喜欢追问数字背后的人文。一条经验如何从一个人传到另一个人？一篇充满缺点的推荐，读者还愿意点赞吗？这些好奇心，慢慢长成了下面的项目。
