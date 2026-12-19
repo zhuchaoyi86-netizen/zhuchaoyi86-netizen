@@ -2,7 +2,7 @@
 
 **[访问我的个人网站 ↗](https://zhuchaoyi86-netizen.github.io/)**　[项目手记](https://zhuchaoyi86-netizen.github.io/#/work) · [行旅摄影](https://zhuchaoyi86-netizen.github.io/#/photos/all) · [诗稿](https://zhuchaoyi86-netizen.github.io/#/poetry) · [个人简历](https://zhuchaoyi86-netizen.github.io/#/resume)
 
-中国地质大学（北京） · 信息管理与信息系统本科生<br>
+中国地质大学（北京） · 信息管理与信息系统<br>
 北京大学 · 经济学辅修
 
 我主要用 **Python 做数据清洗、统计分析和网络模拟**。目前对计算社会科学和消费者行为比较感兴趣，尤其关注信息如何在社交网络中传播，以及人们如何回应网上的商品评价。
