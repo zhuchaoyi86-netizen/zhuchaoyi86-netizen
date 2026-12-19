@@ -2,19 +2,23 @@
 
 **[访问我的个人网站 ↗](https://zhuchaoyi86-netizen.github.io/)**　[项目手记](https://zhuchaoyi86-netizen.github.io/#/work) · [行旅摄影](https://zhuchaoyi86-netizen.github.io/#/photos/all) · [诗稿](https://zhuchaoyi86-netizen.github.io/#/poetry) · [个人简历](https://zhuchaoyi86-netizen.github.io/#/resume)
 
-中国地质大学（北京） 信息管理与信息系统｜
-北京大学 经济学
+中国地质大学（北京） · 信息管理与信息系统　｜　北京大学 · 经济学辅修
 
-我喜欢追问数字背后的人文。一条经验如何从一个人传到另一个人？一篇充满缺点的推荐，读者还愿意点赞吗？这些好奇心，慢慢长成了下面的项目。
+在出版社清洗数据时，我常得停下来，看看一行里多出来的那个字。读小说时也有这个习惯，只是这回舍不得删。
 
-### 数据与研究
+### 研究手记
 
-- **[网络扩散模拟](https://github.com/zhuchaoyi86-netizen/network-diffusion)**　把 Stack Overflow 上 2,407 位用户的互动连成一张网，用 SIS 模型比较三种起始人群对传播的影响。[读实验手记 →](https://zhuchaoyi86-netizen.github.io/#/work/diffusion)
-- **[小红书食品笔记研究](https://github.com/zhuchaoyi86-netizen/xiaohongshu-sentiment-study)**　从 9,999 条商品笔记中筛出 2,899 条食品推荐，用回归分析考察褒贬并存的表达与点赞数之间的关系。[看分析过程 →](https://zhuchaoyi86-netizen.github.io/#/work/sentiment)
+**[一条经验从谁开始传，会有多大差别？](https://zhuchaoyi86-netizen.github.io/#/work/diffusion)**　[模型与代码](https://github.com/zhuchaoyi86-netizen/network-diffusion)
 
-### 可以逛的作品
+我用 Stack Overflow 上 2,407 位用户的互动记录建了一张网，做了 1,500 次 SIS 扩散模拟。传播概率设为 0.20 时，从联系最多的 40 人开始，第 10 步的活跃比例比随机选人高出约 8.4 个百分点。到了最后 50 步，两组的平均活跃比例几乎相同。
 
-| 作品 | 从这里开始 | 源码 |
+**[写下缺点的推荐，还会有人点赞吗？](https://zhuchaoyi86-netizen.github.io/#/work/sentiment)**　[数据清洗与回归分析](https://github.com/zhuchaoyi86-netizen/xiaohongshu-sentiment-study)
+
+我从 9,999 条小红书商品笔记里筛出 2,899 条食品推荐，其中 359 条既有称赞，也有挑剔。考虑字数、配图数量和发布时间后，这些笔记平均收到的赞仍然较少。读者是否因此更信任作者，单看点赞数还答不上来。
+
+### 网页作品
+
+| 作品 | 简介 | 源码 |
 | --- | --- | --- |
 | [中国近代文学图鉴](https://zhuchaoyi86-netizen.github.io/modern-chinese-literature/) | 沿着 1840 至 1949 年的时间线，把作家和作品放回他们的年代。 | [GitHub](https://github.com/zhuchaoyi86-netizen/modern-chinese-literature) |
 | [一人食](https://zhuchaoyi86-netizen.github.io/solo-dining/) | 一个人吃饭时，打开地图，挑一家店、一道菜。 | [GitHub](https://github.com/zhuchaoyi86-netizen/solo-dining) |
@@ -22,4 +26,4 @@
 
 ---
 
-合上电脑，我也写诗，出门常带着相机。[去看一眼伊豆的海。](https://zhuchaoyi86-netizen.github.io/#/photos/izu/cove)
+相机里还留着[伊豆的海](https://zhuchaoyi86-netizen.github.io/#/photos/izu/cove)。在两面黑色的礁石之间，海水蓝得很深。
