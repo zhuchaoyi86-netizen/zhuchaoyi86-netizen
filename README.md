@@ -15,7 +15,7 @@
 
 | 作品 | 从这里开始 | 源码 |
 | --- | --- | --- |
-| [中国现代文学](https://zhuchaoyi86-netizen.github.io/modern-chinese-literature/) | 沿着 1840 至 1949 年的时间线，把作家和作品放回他们的年代。 | [GitHub](https://github.com/zhuchaoyi86-netizen/modern-chinese-literature) |
+| [中国近代文学图鉴](https://zhuchaoyi86-netizen.github.io/modern-chinese-literature/) | 沿着 1840 至 1949 年的时间线，把作家和作品放回他们的年代。 | [GitHub](https://github.com/zhuchaoyi86-netizen/modern-chinese-literature) |
 | [一人食](https://zhuchaoyi86-netizen.github.io/solo-dining/) | 一个人吃饭时，打开地图，挑一家店、一道菜。 | [GitHub](https://github.com/zhuchaoyi86-netizen/solo-dining) |
 | [乐小鲜](https://zhuchaoyi86-netizen.github.io/lexiaoxian/) | 从一笔模拟订单出发，看看校园水果店一天的生意。 | [GitHub](https://github.com/zhuchaoyi86-netizen/lexiaoxian) |
 
